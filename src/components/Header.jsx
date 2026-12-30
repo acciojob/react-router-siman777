@@ -4,9 +4,9 @@ import { NavLink } from 'react-router-dom'
 const Header = () => {
     return (
         <div>
-            <NavLink to="/home">Home</NavLink>
+            <NavLink to="/home">Welcome to my website</NavLink>
             <br />
-            <NavLink to="/about">About</NavLink>
+            <NavLink to="/about">This is a sample React Router program.</NavLink>
         </div>
     )
 }
